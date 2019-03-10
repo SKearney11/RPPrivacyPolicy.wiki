@@ -1,1 +1,1 @@
-This application does not collect or store any user information. This application was created with the Unity game engine and their privacy policy can be found here: https://unity3d.com/legal/privacy-policy
+The application Rogue Prime does not collect or store any user information. This application was created with the Unity game engine and their privacy policy can be found here: https://unity3d.com/legal/privacy-policy
